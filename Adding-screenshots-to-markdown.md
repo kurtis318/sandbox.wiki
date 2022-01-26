@@ -1,6 +1,6 @@
 1. First screenshot
 
-       ![FIRST](https://github.com/kurtis318/sandbox/blob/master/images/ksnip_20220125-224521.png)
+      ![FIRST](https://github.com/kurtis318/sandbox/blob/master/images/ksnip_20220125-224521.png)
 
 2. Second screenshot
 
