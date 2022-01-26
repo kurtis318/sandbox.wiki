@@ -1,6 +1,6 @@
 1. First screenshot
 
-![Alt text](../images//ksnip_20220125-224521.png?raw=true "Title")
+![Alt text](../master/images/ksnip_20220125-224521.png?raw=true "Title")
 
 2. Second screenshot
 
